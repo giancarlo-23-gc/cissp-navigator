@@ -1,8 +1,8 @@
 {
-  "version": "2026.11.19-cissp.1",
+  "version": "2026.11.29-cissp.1",
   "state": "release",
   "count": 800,
-  "bankHash": "911cf61e67374fa5f7c203d72f80a2bddac080d5a4c3324f39ff0d4432103518",
+  "bankHash": "3fe150d860107559d08f3469eb38c7994ad85b8a44c1f99308dc7e353fe1e106",
   "files": [
     {
       "path": "index.html",
@@ -10,7 +10,7 @@
     },
     {
       "path": "assets/app.js",
-      "sha256": "7fd1712e69b36685117e5e86fad15453c1aa5ad6e24f3f455a0feb6191501833"
+      "sha256": "4fd6aadff8d3efbd4a62097dc36f29d71651607f7b869b1ff3a31c10a5c01f2c"
     },
     {
       "path": "assets/app.css",
@@ -34,7 +34,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "7c9bf1d7c8ed1481076af90fd19eb0f7e032ad68e1d084059b5465c89f5d55c2"
+      "sha256": "fd7f72b01bc5c57d7abe4e974cfcb28773d0139a01d2dbc75b9571e527384083"
     }
   ]
 }
