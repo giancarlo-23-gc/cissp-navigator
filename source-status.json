@@ -1,9 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-30T23:35:53.686Z",
-  "pendingSources": [
-    "root-workload-attestation"
-  ],
+  "checkedAt": "2026-12-01T16:39:08.830Z",
+  "pendingSources": [],
   "verifiedSources": [
     "outline",
     "cat",
@@ -223,6 +221,7 @@
     "root-mab",
     "root-hybrid-sync",
     "root-vault-rotation",
+    "root-workload-attestation",
     "root-pinning",
     "root-devolution"
   ]
