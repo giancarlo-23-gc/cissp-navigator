@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-02T08:11:01.320Z",
-  "pendingSources": [],
+  "checkedAt": "2026-12-03T12:48:57.837Z",
+  "pendingSources": [
+    "d68-logging",
+    "d68-secrets",
+    "d68-ssrf",
+    "d68-thirdpartyjs",
+    "root-biba",
+    "root-workload-attestation"
+  ],
   "verifiedSources": [
     "outline",
     "cat",
@@ -141,14 +148,11 @@
     "d68-measures",
     "d68-controls",
     "d68-idps",
-    "d68-logging",
-    "d68-secrets",
     "d68-samm",
     "d68-supply",
     "d68-cicd",
     "d68-xss",
     "d68-csrf",
-    "d68-ssrf",
     "d68-upload",
     "d68-deserialization",
     "d68-command",
@@ -158,7 +162,6 @@
     "d68-massassignment",
     "d68-errors",
     "d68-dos",
-    "d68-thirdpartyjs",
     "d68-webhook",
     "d68-cwe190",
     "d68-cwe416",
@@ -204,7 +207,6 @@
     "root-envelope",
     "root-hkdf",
     "root-crmf",
-    "root-biba",
     "root-dma",
     "root-boot",
     "root-userns",
@@ -221,7 +223,6 @@
     "root-mab",
     "root-hybrid-sync",
     "root-vault-rotation",
-    "root-workload-attestation",
     "root-pinning",
     "root-devolution"
   ]
