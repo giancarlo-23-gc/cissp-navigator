@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-10T01:03:22.896Z",
+  "checkedAt": "2026-12-11T03:45:17.241Z",
   "pendingSources": [
     "d35-ssh",
     "d35-session",
@@ -13,7 +13,8 @@
     "d68-thirdpartyjs",
     "d68-webhook",
     "root-vlan",
-    "root-pinning"
+    "root-pinning",
+    "d68-ai-rmf"
   ],
   "verifiedSources": [
     "outline",
@@ -188,7 +189,6 @@
     "d68-hunting",
     "d68-outofband",
     "d68-honeypot",
-    "d68-ai-rmf",
     "d68-schema-rollback",
     "d68-escrow",
     "d68-personal-safety",
