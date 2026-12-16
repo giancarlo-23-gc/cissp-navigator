@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-16T04:50:23.826Z",
+  "checkedAt": "2026-12-16T20:00:09.185Z",
   "pendingSources": [
     "d12-rights",
     "d12-casb",
@@ -29,6 +29,7 @@
     "root-vlan",
     "root-hybrid-sync",
     "root-pinning",
+    "d12-export",
     "d68-ai-rmf"
   ],
   "verifiedSources": [
@@ -61,7 +62,6 @@
     "d12-ccpa",
     "d12-appi",
     "d12-pipl",
-    "d12-export",
     "d12-copyright",
     "d12-secret",
     "d12-pci",
