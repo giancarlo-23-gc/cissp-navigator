@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T16:49:50.558Z",
+  "checkedAt": "2026-12-19T15:33:48.116Z",
   "pendingSources": [
     "d12-rights",
     "d12-casb",
@@ -24,6 +24,7 @@
     "d68-transitive-groups",
     "d68-hunting",
     "d68-schema-rollback",
+    "d68-conformity",
     "d68-cumulative-update",
     "root-dma",
     "root-boot",
@@ -200,7 +201,6 @@
     "d68-personal-safety",
     "d68-storage-encryption",
     "d68-test-glossary",
-    "d68-conformity",
     "d68-wal",
     "d68-continuity-service",
     "root-synthetic",
