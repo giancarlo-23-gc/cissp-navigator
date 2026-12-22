@@ -1,7 +1,10 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-21T19:54:22.365Z",
-  "pendingSources": [],
+  "checkedAt": "2026-12-22T17:38:34.799Z",
+  "pendingSources": [
+    "d35-ot",
+    "d35-bluetooth"
+  ],
   "verifiedSources": [
     "outline",
     "cat",
@@ -59,7 +62,6 @@
     "d35-container",
     "d35-cloud",
     "d35-iot",
-    "d35-ot",
     "d35-key-establish",
     "d35-gcm",
     "d35-hmac",
@@ -111,7 +113,6 @@
     "d35-monitoring",
     "d35-eap",
     "d35-wlan",
-    "d35-bluetooth",
     "d35-nac",
     "d35-physical-access",
     "d35-proofing",
