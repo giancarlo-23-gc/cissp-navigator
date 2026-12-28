@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T17:04:03.637Z",
+  "checkedAt": "2026-12-28T21:01:14.818Z",
   "pendingSources": [
     "d35-ssh",
     "d35-csrf",
@@ -11,7 +11,9 @@
     "d68-csrf",
     "d68-deserialization",
     "d68-command",
+    "d68-xxe",
     "d68-rest",
+    "d68-errors",
     "d68-adversary"
   ],
   "verifiedSources": [
@@ -155,10 +157,8 @@
     "d68-samm",
     "d68-ssrf",
     "d68-upload",
-    "d68-xxe",
     "d68-password",
     "d68-massassignment",
-    "d68-errors",
     "d68-dos",
     "d68-thirdpartyjs",
     "d68-webhook",
