@@ -1,10 +1,11 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T21:01:14.818Z",
+  "checkedAt": "2026-12-29T18:14:22.913Z",
   "pendingSources": [
     "d35-ssh",
     "d35-csrf",
     "d35-authorization",
+    "d68-logging",
     "d68-supply",
     "d68-cicd",
     "d68-xss",
@@ -14,7 +15,8 @@
     "d68-xxe",
     "d68-rest",
     "d68-errors",
-    "d68-adversary"
+    "d68-adversary",
+    "d12-export"
   ],
   "verifiedSources": [
     "outline",
@@ -46,7 +48,6 @@
     "d12-ccpa",
     "d12-appi",
     "d12-pipl",
-    "d12-export",
     "d12-copyright",
     "d12-secret",
     "d12-pci",
@@ -152,7 +153,6 @@
     "d68-measures",
     "d68-controls",
     "d68-idps",
-    "d68-logging",
     "d68-secrets",
     "d68-samm",
     "d68-ssrf",
