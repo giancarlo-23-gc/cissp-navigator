@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T18:14:22.913Z",
+  "checkedAt": "2026-12-30T17:54:34.112Z",
   "pendingSources": [
     "d35-ssh",
     "d35-csrf",
@@ -15,8 +15,7 @@
     "d68-xxe",
     "d68-rest",
     "d68-errors",
-    "d68-adversary",
-    "d12-export"
+    "d68-adversary"
   ],
   "verifiedSources": [
     "outline",
@@ -48,6 +47,7 @@
     "d12-ccpa",
     "d12-appi",
     "d12-pipl",
+    "d12-export",
     "d12-copyright",
     "d12-secret",
     "d12-pci",
