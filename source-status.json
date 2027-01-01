@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T18:01:36.079Z",
+  "checkedAt": "2027-01-01T18:26:08.408Z",
   "pendingSources": [
     "reset",
+    "d12-pci",
     "d35-ssh",
     "d35-csrf",
     "d35-authorization",
@@ -16,7 +17,8 @@
     "d68-xxe",
     "d68-rest",
     "d68-errors",
-    "d68-adversary"
+    "d68-adversary",
+    "root-business-logic"
   ],
   "verifiedSources": [
     "outline",
@@ -50,7 +52,6 @@
     "d12-export",
     "d12-copyright",
     "d12-secret",
-    "d12-pci",
     "d12-fips199",
     "d12-hardware",
     "d12-components",
@@ -197,7 +198,6 @@
     "d68-cumulative-update",
     "d68-continuity-service",
     "root-synthetic",
-    "root-business-logic",
     "root-sql",
     "root-spiral",
     "root-nsa-oob",
